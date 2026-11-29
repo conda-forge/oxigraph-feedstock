@@ -48,4 +48,4 @@ zip_keys:
   - is_python_min
   - is_abi3
 zstd:
-- '1.5'
+- '1.6'
