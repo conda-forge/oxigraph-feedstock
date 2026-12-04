@@ -36,7 +36,7 @@ python:
 python_min:
 - '3.11'
 rocksdb:
-- '11.13'
+- '11.14'
 rust_compiler:
 - rust
 target_platform:
